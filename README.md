@@ -74,10 +74,11 @@ A full-stack application designed to manage work orders, technicians, service wo
 
 ---
 
+
 ## 🏆 GitHub Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=singh-amrita001&theme=tokyonight&no-frame=true&margin-w=8&row=2&column=4" alt="GitHub profile trophies"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=singh-amrita001&theme=tokyonight&no-frame=true&margin-w=8&row=2&column=4" alt="GitHub profile trophies" />
 </p>
 
 ---
@@ -85,7 +86,7 @@ A full-stack application designed to manage work orders, technicians, service wo
 ## 📈 Contribution Activity Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=singh-amrita001&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=singh-amrita001&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%" />
 </p>
 
 ---
