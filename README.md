@@ -46,7 +46,7 @@ A full-stack application designed to manage work orders, technicians, service wo
 
 **Technologies:** Java, Spring Boot, React.js, MySQL, REST APIs
 
-- Developed and worked with frontend and backend functionality.
+- Worked on frontend and backend functionality.
 - Worked with REST APIs and database operations.
 - Built and explored work-order management workflows.
 
@@ -64,8 +64,8 @@ A full-stack application designed to manage work orders, technicians, service wo
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=singh-amrita001&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=singh-amrita001&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages"/>
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=singh-amrita001&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics"/>
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=singh-amrita001&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages"/>
 </p>
 
 <p align="center">
