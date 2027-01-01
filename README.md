@@ -1,14 +1,14 @@
-
 # 👋 Hi, I'm Amrita Singh
 
-### 💻 Java Full Stack Developer | Spring Boot | React.js | MySQL
+### 💻 Java Full Stack Developer | Spring Boot | React.js | MySQL | AI Applications
 
-I'm a Java Full Stack Developer focused on building practical web applications through training, internship experience, and hands-on projects.
+I'm a Java Full Stack Developer focused on building practical web applications through training, internship experience, and hands-on projects. I enjoy developing backend services with Java and Spring Boot and exploring AI-powered applications.
 
-- 🔭 **Featured Project:** [Keystone – Field Service Management Platform](https://keystone-fullstack-1.onrender.com/)
-- 🌱 **Currently Learning:** Advanced Java, Spring Boot, REST APIs, Docker, and JWT
-- 👯 **Open to Collaborate:** Java Full Stack and open-source projects
-- 💬 **Ask Me About:** Java, Spring Boot, React.js, MySQL, and REST APIs
+- 🤖 **Latest Project:** [Amrita AI Personal Assistant](https://amrita-ai-personal-assistant.onrender.com/)
+- 🚀 **Featured Project:** [Keystone – Field Service Management Platform](https://keystone-fullstack-1.onrender.com/)
+- 🌱 **Currently Learning:** Advanced Java, Spring Boot, REST APIs, Docker, JWT, and AI integration
+- 👯 **Open to Collaborate:** Java Full Stack, AI-powered applications, and open-source projects
+- 💬 **Ask Me About:** Java, Spring Boot, React.js, MySQL, REST APIs, and AI integration
 - 📫 **LinkedIn:** [Connect with me](https://linkedin.com/in/amrita-singh-935971199)
 - 👨‍💻 **GitHub:** [Explore my repositories](https://github.com/singh-amrita001?tab=repositories)
 
@@ -23,8 +23,11 @@ I'm a Java Full Stack Developer focused on building practical web applications t
   <a href="https://github.com/singh-amrita001">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
+  <a href="https://amrita-ai-personal-assistant.onrender.com/">
+    <img src="https://img.shields.io/badge/AI_Project-Live_Demo-6C63FF?style=for-the-badge" alt="Amrita AI Personal Assistant"/>
+  </a>
   <a href="https://keystone-fullstack-1.onrender.com/">
-    <img src="https://img.shields.io/badge/Live_Project-Keystone-6C63FF?style=for-the-badge" alt="Keystone project"/>
+    <img src="https://img.shields.io/badge/Keystone-Live_Project-2EA44F?style=for-the-badge" alt="Keystone project"/>
   </a>
 </p>
 
@@ -38,9 +41,29 @@ I'm a Java Full Stack Developer focused on building practical web applications t
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
-### Keystone — Field Service Management Platform
+### 🤖 1. Amrita AI Personal Assistant
+
+An AI-powered personal assistant application developed using Java and Spring Boot for the backend, with an HTML, CSS, and JavaScript frontend. The project explores integrating AI capabilities into a web application.
+
+**Technologies:** Java, Spring Boot, HTML, CSS, JavaScript, AI integration
+
+- Developed a web-based interface for interacting with an AI assistant.
+- Built backend functionality using Java and Spring Boot.
+- Worked on connecting the frontend with backend services.
+- Deployed the application for online access.
+
+<p align="left">
+  <a href="https://amrita-ai-personal-assistant.onrender.com/">
+    <img src="https://img.shields.io/badge/Live_Demo-Try_AI_Assistant-6C63FF?style=for-the-badge" alt="AI assistant live demo"/>
+  </a>
+  <a href="https://github.com/singh-amrita001/amrita-ai-personal-assistant">
+    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github" alt="AI assistant source code"/>
+  </a>
+</p>
+
+### 🏢 2. Keystone — Field Service Management Platform
 
 A full-stack application designed to manage work orders, technicians, service workflows, parts, and operational dashboards.
 
@@ -49,13 +72,14 @@ A full-stack application designed to manage work orders, technicians, service wo
 - Worked on frontend and backend functionality.
 - Worked with REST APIs and database operations.
 - Built and explored work-order management workflows.
+- Gained hands-on experience with full-stack application development.
 
 <p align="left">
   <a href="https://keystone-fullstack-1.onrender.com/">
-    <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-2EA44F?style=for-the-badge" alt="Live demo"/>
+    <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-2EA44F?style=for-the-badge" alt="Keystone live demo"/>
   </a>
   <a href="https://github.com/singh-amrita001/keystone-fullstack">
-    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github" alt="Source code"/>
+    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github" alt="Keystone source code"/>
   </a>
 </p>
 
@@ -106,6 +130,7 @@ A full-stack application designed to manage work orders, technicians, service wo
 
 - Strengthen my Java and Spring Boot skills.
 - Build reliable, maintainable full-stack applications.
+- Explore practical AI integration in Java applications.
 - Improve problem-solving and database design.
 - Collaborate with developers on real-world projects.
 - Continue learning and growing as a software developer.
